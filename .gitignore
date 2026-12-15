@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# 本地运行数据（默认写到 ~/.dsh/dsh-prompt-optimizer）
+history.jsonl
+settings.json

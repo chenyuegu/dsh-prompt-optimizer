@@ -1,0 +1,23 @@
+- insert:
+    - id: prompt-optimizer
+      name: dsh-prompt-optimizer
+      config:
+        enabled: true
+        provider: ''
+        model: ''
+        reasoningEffort: ''
+        maxTokens: 2048
+        temperature: 0.3
+        contextTurns: 8
+        includeSystemPrompt: true
+        includeProjectInfo: true
+        maxInputChars: 6000
+        maxContextChars: 6000
+        timeoutMs: 60000
+        systemPrompt: ''
+        buttonEnabled: true
+        selectionOnly: true
+        historyEnabled: true
+        historyKeep: 500
+        historyRecordText: true
+        historyAnalyzeCount: 30

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt optimizer",
+    "description": "Adds a composer button that rewrites your draft into an agent-ready prompt using the session context, then writes it back in place."
+  }
+}
